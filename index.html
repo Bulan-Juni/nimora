@@ -12,22 +12,22 @@
 <body>
   <div class="desktop">
     <header class="topbar">
-      <a class="brand" href="#tools" aria-label="Nimora, kembali ke workspace"><span class="brand-mark"><i></i><i></i><i></i><i></i></span><span>nimora<small>YOUR DIGITAL WORKSPACE</small></span></a>
+      <a class="brand" href="#tools" aria-label="Nimora, kembali ke daftar alat"><span class="brand-mark"><i></i><i></i><i></i><i></i></span><span>nimora<small>ALAT UNTUK FILE-MU</small></span></a>
       <div class="top-right"><span class="top-label">RUANG KERJA DIGITALMU</span><span class="clock" id="clock"></span></div>
     </header>
     <main>
       <section class="workspace" id="tools" aria-labelledby="tools-title">
-        <div class="window-bar"><div class="window-controls" aria-hidden="true"><i></i><i></i><i></i></div><span>WORKSPACE</span><span class="window-date">✳ &nbsp; A LITTLE SPACE FOR BIG IDEAS</span></div>
+        <div class="window-bar"><div class="window-controls" aria-hidden="true"><i></i><i></i><i></i></div><span>RUANG KERJA</span><span class="window-date">✳ &nbsp; SEMUA ALAT DALAM SATU TEMPAT</span></div>
         <div class="workspace-body">
-          <div class="section-heading"><div><div class="section-kicker"><span>✳</span> WORKSPACE</div><h1 id="tools-title">Semua file, lebih mudah.</h1><p>Ruang untuk menyelesaikan hal-hal kecil dengan lebih simpel.</p></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Cari tools..." aria-label="Cari tools"><kbd>/</kbd></label></div>
-          <div class="filters" role="group" aria-label="Kategori tools"><button class="filter active" data-filter="all" aria-pressed="true">Semua tools <span>8</span></button><button class="filter" data-filter="pdf" aria-pressed="false">PDF</button><button class="filter" data-filter="image" aria-pressed="false">Gambar</button><button class="filter" data-filter="document" aria-pressed="false">Dokumen</button><div class="filter-note">TEMUKAN YANG KAMU BUTUHKAN <span>✦</span></div></div>
-          <div class="tool-grid" id="tool-grid"></div><p class="empty" id="empty" hidden>Belum ada tools yang cocok. Coba kata kunci lain, ya.</p>
-          <div class="workspace-bottom"><span><i></i> TOOLS BARU SEDANG DISIAPKAN</span><span>Ruang kecil untuk hal-hal besar. &nbsp; ✳</span></div>
+          <div class="section-heading"><div><div class="section-kicker"><span>✳</span> PILIH ALAT</div><h1 id="tools-title">Urusan file jadi lebih mudah.</h1><p>Pilih alat yang kamu butuhkan, lalu mulai.</p></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Cari alat..." aria-label="Cari alat"><kbd>/</kbd></label></div>
+          <div class="filters" role="group" aria-label="Kategori alat"><button class="filter active" data-filter="all" aria-pressed="true">Semua alat <span>8</span></button><button class="filter" data-filter="pdf" aria-pressed="false">PDF</button><button class="filter" data-filter="image" aria-pressed="false">Gambar</button><button class="filter" data-filter="document" aria-pressed="false">Dokumen</button><div class="filter-note">TEMUKAN YANG KAMU BUTUHKAN <span>✦</span></div></div>
+          <div class="tool-grid" id="tool-grid"></div><p class="empty" id="empty" hidden>Alat tidak ditemukan. Coba kata kunci lain.</p>
+          <div class="workspace-bottom"><span><i></i> ALAT BARU SEDANG DISIAPKAN</span><span>Semua alat dalam satu tempat. &nbsp; ✳</span></div>
         </div>
       </section>
     </main>
-    <footer><span>✳ &nbsp; Lebih sedikit ribet, lebih banyak berkarya.</span><span>NIMORA &nbsp; · &nbsp; YOUR DIGITAL WORKSPACE</span></footer>
+    <footer><span>✳ &nbsp; Dibuat untuk membantu pekerjaan sehari-hari.</span><span>NIMORA &nbsp; · &nbsp; RUANG KERJA DIGITAL</span></footer>
   </div>
-  <dialog id="tool-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description"><button class="dialog-close" aria-label="Tutup">×</button><div class="tool-dialog-header"><div class="dialog-icon">✳</div><div><div class="section-kicker">NIMORA WORKSPACE</div><h2 id="dialog-title"></h2></div></div><p id="dialog-description"></p><form id="tool-form"><label class="upload-area" for="file-input"><span class="upload-symbol">＋</span><strong>Pilih file untuk diproses</strong><span id="file-hint"></span></label><input id="file-input" type="file" hidden><div id="file-list" class="file-list" aria-live="polite"></div><div id="tool-options"></div><div class="privacy-note">✳ &nbsp; <span id="privacy-note"></span></div><p class="tool-message" id="tool-message" role="status" aria-live="polite"></p><button class="dialog-button" id="process-button" type="submit">Proses file</button><a id="download-link" class="download-link" hidden>Unduh hasil</a></form></dialog>
+  <dialog id="tool-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description"><button class="dialog-close" type="button" aria-label="Tutup">×</button><div class="tool-dialog-header"><div class="dialog-icon" aria-hidden="true">✳</div><div><div class="section-kicker">NIMORA</div><h2 id="dialog-title"></h2></div></div><p id="dialog-description"></p><form id="tool-form"><label class="upload-area" for="file-input"><span class="upload-symbol" aria-hidden="true">＋</span><strong>Pilih file</strong><span id="file-hint"></span></label><input id="file-input" class="visually-hidden-file" type="file" aria-describedby="file-hint"><div id="file-list" class="file-list" aria-live="polite"></div><div id="tool-options"></div><div class="privacy-note">✳ &nbsp; <span id="privacy-note"></span></div><p class="tool-message" id="tool-message" role="status" aria-live="polite"></p><button class="dialog-button" id="process-button" type="submit">Proses file</button><a id="download-link" class="download-link" hidden>Unduh hasil</a></form></dialog>
 </body>
 </html>
